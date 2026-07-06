@@ -3,13 +3,13 @@
 # Hi, I'm Shabana Sulthana 👋
 
 ### AI Engineer • Full Stack Developer • Machine Learning Enthusiast
-
-Building intelligent, scalable, and user-centric applications by combining Artificial Intelligence, Machine Learning, Generative AI, and Full Stack Development.
-🌐 Portfolio: https://shabanasulthana.github.io  
-💼 LinkedIn: https://www.linkedin.com/in/shabana-sulthana-shaik-37591834b/
-📧 Email: shabanas.9951@gmail.com
-
 </div>
+Building intelligent, scalable, and user-centric applications by combining Artificial Intelligence, Machine Learning, Generative AI, and Full Stack Development.
+- 🌐 Portfolio: https://shabanasulthana.github.io  
+- 💼 LinkedIn: https://www.linkedin.com/in/shabana-sulthana-shaik-37591834b/
+- 📧 Email: shabanas.9951@gmail.com
+
+
 
 ---
 
@@ -44,22 +44,25 @@ MongoDB • MySQL
 
 ---
 
-### Featured Projects
+## Featured Projects
 ### 📊 IntelliFinance AI
 
 An AI-powered financial intelligence platform that transforms Excel and CSV data into actionable business insights. Includes intelligent analytics dashboards, KPI monitoring, financial forecasting, AI-powered RAG chatbot, automated summaries, and downloadable PDF/PPT reports.
+
 **Tech:** React • Node.js • Express.js • MongoDB • OpenAI • RAG • Machine Learning
 ---
 
 ### 🧠 AffectX — AI Emotion Intelligence Platform
 
 A multimodal emotion intelligence platform that detects emotions using facial expressions, voice, and text sentiment. Features ML-powered emotion analytics, mood forecasting, emotion fusion, interactive dashboards, and an AI chatbot that provides personalized emotional support and behavioral insights.
+
 **Tech:** React • FastAPI • Python • Machine Learning • NLP • Computer Vision
 ---
 
 ### 👗 AuraWear X
 
 Enterprise AI fashion commerce platform featuring AI Style Match, personalized recommendations, Outfit Builder, Smart Lookbook, Stripe payments, wishlist, reviews, authentication, and complete admin inventory management.
+
 **Tech:** React • Node.js • MongoDB • Computer Vision • AI
 ---
 
@@ -71,7 +74,7 @@ Machine Learning-based news classification system capable of categorizing articl
 
 ## 🤝 Let's Connect
 🌐 Portfolio → https://shabanasulthana.github.io
-💼 LinkedIn → https://linkedin.com/in/YOUR-LINKEDIN
-📧 Email → YOUR_EMAIL
+💼 LinkedIn → https://www.linkedin.com/in/shabana-sulthana-shaik-37591834b
+📧 Email → shabanas.9951@gmail.com
 
 ⭐ *"Turning ideas into intelligent, scalable software with AI and engineering excellence."*
