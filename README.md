@@ -3,12 +3,14 @@
 # Hi, I'm Shabana Sulthana 👋
 
 ### AI Engineer • Full Stack Developer • Machine Learning Enthusiast
-</div>
-Building intelligent, scalable, and user-centric applications by combining Artificial Intelligence, Machine Learning, Generative AI, and Full Stack Development.
-- 🌐 Portfolio: https://shabanasulthana.github.io  
-- 💼 LinkedIn: https://www.linkedin.com/in/shabana-sulthana-shaik-37591834b/
-- 📧 Email: shabanas.9951@gmail.com
 
+Building intelligent, scalable, and user-centric applications by combining Artificial Intelligence, Machine Learning, Generative AI, and Full Stack Development.
+
+</div>
+
+- 🌐 Portfolio: https://shabanasulthana.github.io  
+- 🤖 Passionate about AI, Generative AI, Machine Learning & Full Stack Development
+-  📧 Email: shabanas.9951@gmail.com
 
 
 ---
@@ -16,7 +18,7 @@ Building intelligent, scalable, and user-centric applications by combining Artif
 ## 👩‍💻 About Me
 
 I'm a Computer Science undergraduate passionate about solving real-world problems through AI-powered software. I enjoy designing end-to-end applications that integrate Machine Learning, RAG, NLP, Computer Vision, and modern web technologies to deliver impactful user experiences.
-- 🎓 B.Tech Computer Science Engineering (CGPA: **9.31/10**)
+- 🎓 B.Tech Computer Science Engineering (CGPA: **9.39/10**)
 - 🤖 Passionate about AI, Generative AI, Machine Learning & Full Stack Development
 - 💡 Interested in LLMs, RAG Systems, Computer Vision, NLP, and Intelligent Applications
 - 📚 Currently learning System Design, Distributed Systems, Cloud Computing & MLOps
